@@ -1,0 +1,17 @@
+C:\Users\MegaOS\source\repos\projetos\.vs\projetos\HelpMate.desktop\HelpMate.desktop\bin\Debug\HelpMate.desktop.exe.config
+C:\Users\MegaOS\source\repos\projetos\.vs\projetos\HelpMate.desktop\HelpMate.desktop\bin\Debug\HelpMate.desktop.exe
+C:\Users\MegaOS\source\repos\projetos\.vs\projetos\HelpMate.desktop\HelpMate.desktop\bin\Debug\HelpMate.desktop.pdb
+C:\Users\MegaOS\source\repos\projetos\.vs\projetos\HelpMate.desktop\HelpMate.desktop\obj\Debug\HelpMate.desktop.csproj.AssemblyReference.cache
+C:\Users\MegaOS\source\repos\projetos\.vs\projetos\HelpMate.desktop\HelpMate.desktop\obj\Debug\HelpMate.desktop.FormAdmin.resources
+C:\Users\MegaOS\source\repos\projetos\.vs\projetos\HelpMate.desktop\HelpMate.desktop\obj\Debug\HelpMate.desktop.FormAgente.resources
+C:\Users\MegaOS\source\repos\projetos\.vs\projetos\HelpMate.desktop\HelpMate.desktop\obj\Debug\HelpMate.desktop.FormAvaliacao.resources
+C:\Users\MegaOS\source\repos\projetos\.vs\projetos\HelpMate.desktop\HelpMate.desktop\obj\Debug\HelpMate.desktop.FormCategorias.resources
+C:\Users\MegaOS\source\repos\projetos\.vs\projetos\HelpMate.desktop\HelpMate.desktop\obj\Debug\HelpMate.desktop.FormTemplates.resources
+C:\Users\MegaOS\source\repos\projetos\.vs\projetos\HelpMate.desktop\HelpMate.desktop\obj\Debug\HelpMate.desktop.FormUsuario.resources
+C:\Users\MegaOS\source\repos\projetos\.vs\projetos\HelpMate.desktop\HelpMate.desktop\obj\Debug\HelpMate.desktop.LoginForm.resources
+C:\Users\MegaOS\source\repos\projetos\.vs\projetos\HelpMate.desktop\HelpMate.desktop\obj\Debug\HelpMate.desktop.Properties.Resources.resources
+C:\Users\MegaOS\source\repos\projetos\.vs\projetos\HelpMate.desktop\HelpMate.desktop\obj\Debug\HelpMate.desktop.csproj.GenerateResource.cache
+C:\Users\MegaOS\source\repos\projetos\.vs\projetos\HelpMate.desktop\HelpMate.desktop\obj\Debug\HelpMate.desktop.csproj.CoreCompileInputs.cache
+C:\Users\MegaOS\source\repos\projetos\.vs\projetos\HelpMate.desktop\HelpMate.desktop\obj\Debug\HelpMate.desktop.exe
+C:\Users\MegaOS\source\repos\projetos\.vs\projetos\HelpMate.desktop\HelpMate.desktop\obj\Debug\HelpMate.desktop.pdb
+C:\Users\MegaOS\source\repos\projetos\.vs\projetos\HelpMate.desktop\HelpMate.desktop\obj\Debug\HelpMate.desktop.exe.config
